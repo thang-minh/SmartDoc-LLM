@@ -80,6 +80,8 @@ from ui_modules.pdf_unlock_ui import show_pdf_unlock_ui
 from ui_modules.pdf_protect_ui import show_pdf_protect_ui
 from ui_modules.pdf_editor_ui import show_pdf_editor_ui
 from ui_modules.pdf_signer_ui import show_pdf_signer_ui
+from ui_modules.batch_processing_ui import show_batch_processing_ui
+
 from ui_modules.feedback_ui import show_feedback_ui
 from ui_modules.company_admin_ui import show_company_admin_ui
 from ui_modules.company_documents_ui import show_company_documents_ui
@@ -175,7 +177,18 @@ NAVIGATION_GROUPS = {
             "icon": "cpu",
             "desc": "Phân loại tài liệu tiếng Việt với PhoBERT, OCR và phân tích sâu bằng LLM.",
             "route": lambda: show_main_smartdoc_ui(API_KEY_CONFIG, POPPLER_PATH_ENV_CONFIG),
+        }, 
+        "Batch Processing": {
+            "label": "Xử lý tài liệu hàng loạt",
+            "url_path": "batch-processing",
+            "icon": "layers",
+            "desc": (
+               "OCR và phân loại PhoBERT nhiều tài liệu, "
+               "xác minh và xuất Excel."
+            ),
+        "route": lambda: show_batch_processing_ui(),
         },
+        
         "Form Extraction": {
             "label": "Trích xuất Form (Ảnh)",
             "url_path": "form-extraction",

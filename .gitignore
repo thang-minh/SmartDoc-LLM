@@ -26,6 +26,20 @@ venv/
 .DS_Store
 Thumbs.db
 
+venv/
+.venv/
+.venv-ocr/
+__pycache__/
+*.pyc
+
+.env
+.env.local
+
+.cache/
+*.safetensors
+*.joblib
+*.pt
+*.pth
 # Encrypted runtime session store & local DBs
 .smartdoc_sessions/
 *.enc
